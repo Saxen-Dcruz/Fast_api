@@ -1,0 +1,5 @@
+fastapienv/
+__pycache__/
+*.pyc/
+*.pyo/
+fastapi-the-complete-course/
